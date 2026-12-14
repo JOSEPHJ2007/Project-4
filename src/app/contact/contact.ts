@@ -1,0 +1,24 @@
+import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
+
+@Component({
+  selector: 'app-contact',
+  standalone: true,
+  imports: [FormsModule, CommonModule],
+  templateUrl: './contact.html',
+  styleUrl: './contact.css'
+})
+export class Contact {
+  name = '';
+  email = '';
+  message = '';
+  submitted = false;
+
+  onSubmit() {
+    this.submitted = true;
+    this.name = '';
+    this.email = '';
+    this.message = '';
+  }
+}

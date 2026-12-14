@@ -1,0 +1,18 @@
+<div class="container my-5" *ngIf="product">
+  <a routerLink="/products" class="btn btn-outline-secondary mb-4">← Back to Products</a>
+
+  <div class="row g-4 align-items-center">
+    <div class="col-md-5 text-center">
+      <img [src]="product.image" [alt]="product.title" class="img-fluid" style="max-height: 350px;" />
+    </div>
+
+    <div class="col-md-7">
+      <span class="badge bg-secondary text-uppercase mb-2">{{ product.category }}</span>
+      <h2>{{ product.title }}</h2>
+      <p class="text-warning fw-bold">★ {{ product.rating?.rate }} ({{ product.rating?.count }} reviews)</p>
+      <h3 class="text-primary fw-bold my-3">${{ product.price }}</h3>
+      <p class="text-muted">{{ product.description }}</p>
+      <button class="btn btn-primary mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
